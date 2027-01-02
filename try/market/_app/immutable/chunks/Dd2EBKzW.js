@@ -1,0 +1,1 @@
+var e=/^[0-9A-HJKMNP-TV-Z]{8}$/;function t(t){let n=t.toUpperCase().replace(/[\s‐-―-]/g,``).replace(/O/g,`0`).replace(/[IL]/g,`1`);return e.test(n)?`${n.slice(0,4)}-${n.slice(4)}`:null}export{t};

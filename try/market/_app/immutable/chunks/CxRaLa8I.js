@@ -1,0 +1,1 @@
+import{d,n,r,u}from"./D_lCgcoM.js";function i(i,a,o,s){let{text:c,name:l,...t}=u(a),e=d(t).spacing+o,f={...t,own:s?t.own:[],style:{...t.style,stack:!1,spacing:e}};return r(i,f,d(f)).missing.length?null:n(i,f,{even:!0,level:!0})}export{i as writeLine};

@@ -1,0 +1,1 @@
+import"../chunks/CK3rlUrf.js";import"../chunks/BKWJ2dbK.js";import{t}from"../chunks/CVy6xDJf.js";function e(e){t(e,{tab:`popular`})}export{e as component};

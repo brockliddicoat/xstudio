@@ -1,0 +1,1 @@
+import{Ft as e,Pt as t,Ut as a,n}from"./CFrKVlo4.js";import{c as i,r}from"./B6H12WYQ.js";import"./DDYXzdhs.js";import"./wsLf6H89.js";function o(o,s){e(s,!0),n(()=>{let{search:e,hash:t}=i.url,[n=`/`,o]=a(s.to).split(`#`);r(n+e+(t||(o?`#${o}`:``)),{replace:!0})}),t()}export{o as t};

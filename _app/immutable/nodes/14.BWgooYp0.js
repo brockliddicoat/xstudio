@@ -1,0 +1,1 @@
+import"../chunks/CFrKVlo4.js";import"../chunks/C-gctG0s.js";import{t}from"../chunks/DC535X3w.js";function e(e){t(e,{tab:`newest`})}export{e as component};

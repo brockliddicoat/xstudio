@@ -1,0 +1,1 @@
+import{Ut as e}from"./CFrKVlo4.js";import"./DDYXzdhs.js";var t=t=>`${e(`/community`)}?design=${t}`,n=e=>new URL(t(e),location.origin).href;export{t as n,n as t};

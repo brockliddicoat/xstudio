@@ -1,0 +1,1 @@
+import"../chunks/CK3rlUrf.js";import"../chunks/BKWJ2dbK.js";import{t}from"../chunks/C9qmWvuo.js";function e(e){t(e,{tab:`newest`})}export{e as component};

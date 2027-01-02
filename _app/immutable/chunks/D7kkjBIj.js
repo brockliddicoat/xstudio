@@ -1,0 +1,1 @@
+import{Wt as e}from"./CJDyTFDT.js";import"./-oNXuumI.js";var t=()=>e(`/`).replace(/\/$/,``),n=e=>((e.pathname.startsWith(t())?e.pathname.slice(t().length):e.pathname).replace(/(.)\/$/,`$1`)||`/`)+e.search,r=e=>t()+(/^\/(?![/\\])/.test(e)?e:`/`);export{r as n,n as t};

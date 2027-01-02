@@ -1,0 +1,1 @@
+import"../chunks/CK3rlUrf.js";import"../chunks/BKWJ2dbK.js";import{t}from"../chunks/Cd-yBi70.js";function e(e){t(e,{to:`/customize/signature`})}export{e as component};

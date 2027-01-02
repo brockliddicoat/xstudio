@@ -1,0 +1,1 @@
+import{Dt as e,Tt as t,tt as n}from"./CFrKVlo4.js";var r=new class{#e=e(`slx`);get mouse(){return n(this.#e)}set mouse(e){t(this.#e,e,!0)}#t=e(`all`);get among(){return n(this.#t)}set among(e){t(this.#t,e,!0)}#n=e(`all`);get show(){return n(this.#n)}set show(e){t(this.#n,e,!0)}before=`slx`;#r=e(null);get ask(){return n(this.#r)}set ask(e){t(this.#r,e,!0)}hung=0};export{r as t};

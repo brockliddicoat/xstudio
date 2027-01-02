@@ -1,0 +1,1 @@
+import"../chunks/CFrKVlo4.js";import"../chunks/C-gctG0s.js";import{t}from"../chunks/CcWjQBir.js";function e(e){t(e,{to:`/community/chosen-ones`})}export{e as component};

@@ -1,0 +1,1 @@
+import{Wt as e}from"./CK3rlUrf.js";import"./DdjoCjFc.js";var t=t=>`${e(`/community`)}?design=${t}`,n=e=>new URL(t(e),location.origin).href;export{t as n,n as t};

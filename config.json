@@ -1,0 +1,10 @@
+{
+	"apiBase": "https://xstudio-api.brockliddicoat.workers.dev",
+	"discord": "https://discord.gg/finalmouse",
+	"role": "The Chosen One",
+	"contact": "brockliddicoat",
+	"deadline": "2027-01-31",
+	"site": "https://brockliddicoat.github.io/xstudio/",
+	"signin": false,
+	"market": true
+}

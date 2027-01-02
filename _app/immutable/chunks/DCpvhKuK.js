@@ -1,0 +1,1 @@
+import{o}from"./BTjYF4L9.js";import{n,t}from"./ee_ui5mZ.js";import{t as r}from"./DW9_Y9Bp.js";function i(i){for(let{id:n,name:a,posts:e}of o.records){if(!e||r(a))continue;let s=i.find(o=>e.includes(o.id)&&r(o.name))?.name;s&&(o.rename(n,s),t.id===n&&t.rename(s))}if(!n.person||r(n.person))return;let a=i.find(o=>o.by&&r(o.by))?.by;a&&(n.person=a,n.save())}export{i as takeNames};

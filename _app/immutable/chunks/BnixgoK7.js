@@ -1,0 +1,1 @@
+import{Et as e,Ot as t,nt as n}from"./CJDyTFDT.js";var r=new class{#e=t(`slx`);get mouse(){return n(this.#e)}set mouse(t){e(this.#e,t,!0)}#t=t(`all`);get among(){return n(this.#t)}set among(t){e(this.#t,t,!0)}#n=t(`all`);get show(){return n(this.#n)}set show(t){e(this.#n,t,!0)}before=`slx`;#r=t(null);get ask(){return n(this.#r)}set ask(t){e(this.#r,t,!0)}hung=0};export{r as t};

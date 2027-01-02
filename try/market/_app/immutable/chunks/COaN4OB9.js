@@ -1,0 +1,1 @@
+import{Et as e,Ot as t,nt as n}from"./CK3rlUrf.js";var r=new class{#e=t(null);get instead(){return n(this.#e)}set instead(t){e(this.#e,t)}#t=t(!0);get tabs(){return n(this.#t)}set tabs(t){e(this.#t,t,!0)}};export{r as t};

@@ -1,0 +1,1 @@
+import"./CK3rlUrf.js";import"./BKWJ2dbK.js";import{i as e}from"./DcKcXWkR.js";import{t}from"./CZDDfH4s.js";function n(n){t(n,{get pages(){return e},label:`Arena`})}export{n as t};

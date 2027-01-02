@@ -1,0 +1,1 @@
+import{Dt as e,Tt as t,tt as n}from"./CFrKVlo4.js";var r=new class{#e=e(null);get action(){return n(this.#e)}set action(e){t(this.#e,e)}#t=e(null);get instead(){return n(this.#t)}set instead(e){t(this.#t,e)}#n=e(!0);get tabs(){return n(this.#n)}set tabs(e){t(this.#n,e,!0)}};export{r as t};
